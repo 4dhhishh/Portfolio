@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adish Manu | BCA Student Portfolio</title>
+  <meta name="description" content="Portfolio of Adish Manu, BCA 1st-year student at Jain University Kochi.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ICON SPRITE: one consistent line-icon theme. Use with <svg class="ic"><use href="#i-NAME"/></svg> -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6M12 19h8"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.7V17c0 .6-.5 1-1.2 1.2C7.9 18.7 7 20.2 7 22M14 14.7V17c0 .6.5 1 1.2 1.2 1.9.5 2.8 2 2.8 3.8M18 2H6v7a6 6 0 0 0 12 0V2z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><path d="m8.2 13.9-1.2 9 5-3 5 3-1.2-9"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/><circle cx="9" cy="7" r="4"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5zM6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7l10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9l-3.8 3.8z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 21 3"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </defs>
+</svg>
+
+<div id="bubbles" aria-hidden="true"></div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav">
+  <a class="logo" href="#home"><span class="logo-dot">A</span>Adish<b>.</b></a>
+  <nav id="menu" aria-label="Main navigation">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="theme" class="icon-btn pfx" aria-label="Toggle dark mode"><svg class="ic"><use href="#i-moon"/></svg></button>
+  <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div id="symbols" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hello rv">👋 Hello, I'm</p>
+      <h1 class="rv">Adish <span class="shimmer">Manu</span></h1>
+      <p class="role rv">BCA 1st-Year Student · Jain University Kochi</p>
+      <p class="typing rv"><span id="typed"></span><span class="caret"></span></p>
+      <p class="lead rv">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+      <div class="btns rv">
+        <!-- Put your resume PDF in this folder and name it resume.pdf -->
+        <a class="btn btn-p pfx" href="resume.pdf" download><svg class="ic"><use href="#i-download"/></svg>Download Resume</a>
+        <a class="btn btn-o pfx" href="#projects"><svg class="ic"><use href="#i-layers"/></svg>View My Projects</a>
+      </div>
+      <div class="socials rv">
+        <a class="icon-btn pfx" href="https://github.com/4dhhishh" target="_blank" rel="noopener" aria-label="GitHub profile"><svg class="ic"><use href="#i-github"/></svg></a>
+        <a class="icon-btn pfx" href="https://www.linkedin.com/in/adish-manu-533b54418/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+        <a class="icon-btn pfx" href="#contact" aria-label="Contact"><svg class="ic"><use href="#i-mail"/></svg></a>
+      </div>
+    </div>
+    <div class="photo rv">
+      <!-- To use your photo: remove data-ph and set src="images/photo.jpg" -->
+      <img data-ph="Your Photo" alt="Profile photo placeholder for Adish Manu">
+      <span class="orb o1 bdg pfx"><svg class="ic"><use href="#i-code"/></svg></span>
+      <span class="orb o2 bdg pfx"><svg class="ic"><use href="#i-zap"/></svg></span>
+      <span class="orb o3 bdg pfx"><svg class="ic"><use href="#i-book"/></svg></span>
+    </div>
+  </div>
+  <div class="wave" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 110 480 10 720 60C960 110 1200 10 1440 60C1680 110 1920 10 2160 60C2400 110 2640 10 2880 60V120H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 110 480 10 720 60C960 110 1200 10 1440 60C1680 110 1920 10 2160 60C2400 110 2640 10 2880 60V120H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 110 480 10 720 60C960 110 1200 10 1440 60C1680 110 1920 10 2160 60C2400 110 2640 10 2880 60V120H0Z"/></svg>
+  </div>
+</section>
+
+<!-- ============ ABOUT + EDUCATION ============ -->
+<section id="about" class="section">
+  <div class="wrap">
+    <h2 class="title rv">About <span>Me</span></h2>
+    <!-- EDIT: replace the text in these cards with your own words -->
+    <div class="grid">
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-cap"/></svg></span><h3>Education</h3><p>Pursuing a Bachelor of Computer Applications at Jain University Kochi. Currently in my first year, building strong fundamentals.</p></article>
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-zap"/></svg></span><h3>Why BCA?</h3><p>I wanted a path where I can learn how software works and use it to build useful things. (Edit with your own reason.)</p></article>
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-globe"/></svg></span><h3>Interest in Computer Science</h3><p>I enjoy understanding how technology works, from the websites we use daily to the logic behind programs.</p></article>
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-terminal"/></svg></span><h3>Programming Interests</h3><p>Web development with HTML, CSS and JavaScript, and problem solving with Python and C.</p></article>
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-book"/></svg></span><h3>Learning Goals</h3><p>Get strong at data structures, build one project every semester, and contribute to open source.</p></article>
+      <article class="card rv"><span class="bdg pfx"><svg class="ic"><use href="#i-trophy"/></svg></span><h3>Career Aspirations</h3><p>To grow into a skilled software developer who builds solutions that make a real difference.</p></article>
+    </div>
+
+    <h3 class="sub rv" id="education">Education Timeline</h3>
+    <div class="tl">
+      <div class="tl-i rv card"><b>Bachelor of Computer Applications (BCA) · First Year</b><br><span class="mu">Jain University Kochi · Current · Expected graduation: 2029 (edit if different)</span></div>
+      <div class="tl-i rv card"><b>Higher Secondary (Class 12)</b><br><span class="mu">[Your school name] · [Year] · [Stream / Board]  ← edit me</span></div>
+      <div class="tl-i rv card"><b>Secondary School (Class 10)</b><br><span class="mu">[Your school name] · [Year]  ← edit me</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS (cards are built by script.js) ============ -->
+<section id="skills" class="section alt">
+  <div class="wrap">
+    <h2 class="title rv">Technical <span>Skills</span></h2>
+    <p class="sub-p rv">Still learning! Click a bar to change your level, ✕ to remove a skill you haven't learned yet, or add your own.</p>
+    <div id="skillGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS (most important) ============ -->
+<section id="achievements" class="section feature">
+  <div class="wrap">
+    <h2 class="title rv">My <span>Achievements</span></h2>
+    <p class="sub-p rv">Cards marked <b>SAMPLE</b> are placeholders. Replace them with your genuine achievements in <code>js/script.js</code>.</p>
+    <div id="tabs" class="tabs rv" role="tablist"></div>
+    <div id="achGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <div class="wrap">
+    <h2 class="title rv">My <span>Projects</span></h2>
+    <div id="projGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section id="certifications" class="section alt">
+  <div class="wrap">
+    <h2 class="title rv">Certifi<span>cations</span></h2>
+    <div id="certGrid" class="grid"></div>
+  </div>
+</section>
+
+<!-- ============ WORKSHOPS & ACTIVITIES ============ -->
+<section id="activities" class="section">
+  <div class="wrap">
+    <h2 class="title rv">Workshops &amp; <span>Activities</span></h2>
+    <div id="actList" class="tl"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section alt">
+  <div class="wrap">
+    <h2 class="title rv">Get In <span>Touch</span></h2>
+    <div class="contact-grid">
+      <div class="rv">
+        <p class="sub-p">I'm always happy to talk about tech, projects, or learning opportunities.</p>
+        <ul class="clist">
+          <!-- EDIT: put your real email here -->
+          <li><span class="bdg pfx"><svg class="ic"><use href="#i-mail"/></svg></span><a href="mailto:your.email@example.com">your.email@example.com</a></li>
+          <li><span class="bdg pfx"><svg class="ic"><use href="#i-linkedin"/></svg></span><a href="https://www.linkedin.com/in/adish-manu-533b54418/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><span class="bdg pfx"><svg class="ic"><use href="#i-github"/></svg></span><a href="https://github.com/4dhhishh" target="_blank" rel="noopener">github.com/4dhhishh</a></li>
+          <li><span class="bdg pfx"><svg class="ic"><use href="#i-pin"/></svg></span>Kochi, Kerala, India</li>
+        </ul>
+      </div>
+      <form id="form" class="card rv" novalidate>
+        <label>Name<input name="name" autocomplete="name"><small class="err"></small></label>
+        <label>Email<input name="email" type="email" autocomplete="email"><small class="err"></small></label>
+        <label>Subject<input name="subject"><small class="err"></small></label>
+        <label>Message<textarea name="message" rows="5"></textarea><small class="err"></small></label>
+        <button class="btn btn-p pfx" type="submit"><svg class="ic"><use href="#i-send"/></svg>Send Message</button>
+        <p class="mu note">No server is connected. After validation, your email app opens with the message ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wave flip" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 110 480 10 720 60C960 110 1200 10 1440 60C1680 110 1920 10 2160 60C2400 110 2640 10 2880 60V120H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 120" preserveAspectRatio="none"><path d="M0 60C240 110 480 10 720 60C960 110 1200 10 1440 60C1680 110 1920 10 2160 60C2400 110 2640 10 2880 60V120H0Z"/></svg>
+  </div>
+  <p>© <span id="year"></span> Adish Manu · BCA, Jain University Kochi · Built with HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<button id="top" class="icon-btn pfx" aria-label="Back to top"><svg class="ic"><use href="#i-up"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- Certificate / proof preview popup -->
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="mbox">
+    <button class="icon-btn mclose" aria-label="Close preview"><svg class="ic"><use href="#i-x"/></svg></button>
+    <img id="mImg" alt="Preview placeholder">
+    <h3 id="mTitle"></h3><p id="mSub" class="mu"></p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
